@@ -1,0 +1,4 @@
+rhino3dm
+matplotlib
+mcp
+anthropic
