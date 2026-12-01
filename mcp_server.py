@@ -2,8 +2,8 @@
 A real Model Context Protocol (MCP) server exposing the deterministic
 massing/environment engine as callable tools.
 
-This is the same underlying pattern documented in Xun Liu's own
-NeurIPS 2025 paper on MCP-driven parametric modeling (LLM agents
+This follows the pattern described in Liu and Tian's
+NeurIPS 2025 Creative AI Track paper on MCP-driven parametric modeling (LLM agents
 calling structured, executable Grasshopper/geometry commands through
 MCP rather than being asked to produce raw geometry themselves), built
 here against the official Anthropic Model Context Protocol Python SDK
